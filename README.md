@@ -25,6 +25,7 @@ This is a simple repository meant to document current software and websites for 
 - [VideoJaNai](https://github.com/the-database/VideoJaNai): Allows for fast video upscaling utilizing TensorRT (On Nvidia cards), DirectML, or NCNN within a clean GUI. Only supports ONNX. Use chaiNNer to convert pth models to ONNX for usage.
 - [REAL-Video-Enhancer](https://github.com/TNTwise/REAL-Video-Enhancer): A fast and multiplatform video upscaling program, supports TensorRT and NCNN.
 - [chaiNNer](https://chainner.app/): chaiNNer can also process videos, however it is extremely slow compared to Vapourkit and VideoJaNai
+- [SeedVR2](https://seedvr2.net/): Browser-based cloud runner for SeedVR2 diffusion video and image upscaling (up to 4K video / 8K images) for users without high-VRAM local GPUs; also includes a free browser [Resolution & Sharpness Check](https://seedvr2.net/tools/resolution-check) and [Cloud vs RTX 4090 Cost Calculator](https://seedvr2.net/video-upscaling-cost-calculator).
 
 ### :mag: Finding Models:
 - [OpenModelDB](https://openmodeldb.info): This website contains a bunch of community trained models. You can use these models as they are, or use them as pretrains for your own model
